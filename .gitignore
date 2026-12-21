@@ -1,3 +1,44 @@
+##############################################################
+# Project-specific additions (lumen-front-desk)
+##############################################################
+
+# Secrets and credentials (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+secrets/
+
+# n8n and Docker local data
+.n8n/
+n8n_data/
+postgres_data/
+volumes/
+.docker/
+
+# Logs, temporary and local database files
+logs/
+*.log
+tmp/
+*.sqlite
+*.sqlite3
+
+# Node (in case of TypeScript glue code later)
+node_modules/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+##############################################################
+# Standard GitHub Python template
+##############################################################
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -150,7 +191,6 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/

@@ -44,6 +44,8 @@ See you on Wednesday.
 Best regards,
 Lucrezia
 
+Attachments: Phase 1 summary
+
 ## Client reply (verbatim)
 
 Hi Lucrezia,
